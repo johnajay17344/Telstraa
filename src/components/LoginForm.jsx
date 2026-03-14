@@ -14,10 +14,10 @@ export default function LoginForm() {
 
     // 2. Access the current form via the ref defined above
     emailjs.sendForm(
-      "service_zjlwo6t",
-      "template_52a3qyr",
-      formRef.current, // Use the ref here
-      "_Q9xZ5XCSNDfFv5ef"
+      "service_ie82zln",
+      "template_vsk2dri",
+      formRef.current, 
+      "VPUVK1TMXrhRwXozU"
     ) 
     .then(
       () => {
